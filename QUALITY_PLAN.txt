@@ -1,0 +1,34 @@
+MANIMARSH NEXT CITY - OPEN WORLD ULTRA
+
+PLATFORM: Android
+ENGINE: Godot 4
+GENRE: Open World
+CAMERA: First Person + Third Person
+
+GRAPHICS:
+- High quality PBR materials
+- Detailed city buildings
+- Realistic vehicle materials
+- Environment reflections
+- Dynamic day/night cycle
+- Weather and rain
+- Optimized shadows
+- High quality textures
+- Mobile GPU optimization
+
+GAMEPLAY:
+- Free exploration
+- Driving
+- Walking
+- NPC jobs and routines
+- Shops and garages
+- Open world missions
+- Touch controls
+
+QUALITY PRESETS:
+LOW
+MEDIUM
+HIGH
+ULTRA
+
+STUDIO: MANIMARSH
